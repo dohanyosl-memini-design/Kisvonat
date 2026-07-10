@@ -1,6 +1,6 @@
-# 🚂 Kisvonat
+# 🚂 Gyulai Kisvonat
 
-Snake-stílusú böngészős webjáték mobilra optimalizálva: a kígyó helyett egy **kisvonat** kanyarog a pályán, a kaja helyett pedig **utasokat** kell felvenni. Minden felvett utassal egy vagonnal hosszabb lesz a vonat – és az utas be is ül a vagon ablakába!
+Snake-stílusú böngészős webjáték mobilra optimalizálva: a kígyó helyett a **gyulai kisvonat** kanyarog a pályán, a kaja helyett pedig **utasokat** kell felvenni. Minden felvett utassal egy vagonnal hosszabb lesz a vonat – és az utas be is ül a vagon ablakába!
 
 ## Játék
 
